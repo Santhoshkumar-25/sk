@@ -1,13 +1,18 @@
 package com.example.hex;
 
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-@SpringBootApplication
-public class HexApplication {
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
 
-	public static void main(String[] args) {
-		SpringApplication.run(HexApplication.class, args);
-	}
+// Marking this class as a REST controller
+@RestController
+public class Controller { 
 
+    // Mapping the root URL ("/") to this method
+    @RequestMapping("/") 
+    public String helloWorld() { 
+        
+        // Returning a simple "Hello World" response
+        return "Hello World"; 
+    } 
 }
